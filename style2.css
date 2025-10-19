@@ -1,0 +1,139 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f8ff;
+  background: url(img.jpg) no-repeat;
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #b65c45;
+  color: #FFF6E5;
+  text-align: center;
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+}
+
+h3 {
+    text-align: center;
+    margin: 20px;
+    background-color: #f8fefc;
+    border: 1px solid #c8d3d3;
+    border-radius: 8px;
+    padding: 20px 30px;
+    /* box-shadow: 4px 6px 0px #115297; */
+    max-width: 850px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-inline: auto;
+
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    color: #FFF6E5;
+}
+
+ul {
+    margin: 20px;
+    background-color: #f8fefc;
+    border: 1px solid #c8d3d3;
+    border-radius: 8px;
+    padding: 20px 30px;
+    /* box-shadow: 4px 6px 0px #115297; */
+    max-width: 850px;
+    gap: 10px;
+    align-items: center;
+    margin-inline: auto;
+
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    color: #FFF6E5;
+}
+
+.wrapper {
+    width: 420px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    color: #FFF6E5;
+    border-radius: 10px;
+    padding: 30px 40px;
+}
+
+nav {
+  background-color: #a84a3d;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #FFF6E5;
+  padding: 10px 20px;
+  margin: 5px;
+  display: inline-block;
+  border: 1px solid #b65c45;
+  border-radius: 5px;
+  background-color: #b65c45;
+}
+
+nav a:hover {
+  background-color: #a84a3d;
+  color: #ffd7b5;
+  transition: 0.3s ease;
+
+}
+
+section {
+  padding: 20px;
+}
+
+
+/* RESPONSIVE UNTUK MOBILE */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 20px;
+  }
+
+  nav a {
+    display: block;
+    margin: 8px auto;
+    width: 80%;
+  }
+
+  .wrapper, ul, h3 {
+    width: 90%;
+    font-size: 14px;
+    padding: 15px;
+  }
+
+  table {
+    font-size: 12px;
+    width: 100%;
+  }
+
+  th, td {
+    padding: 8px;
+  }
+
+  body {
+    background-size: cover;
+    background-position: center;
+  }
+}
+
+/* Agar tabel bisa digeser di HP */
+.table-container {
+  overflow-x: auto;
+}
